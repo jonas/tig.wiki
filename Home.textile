@@ -10,8 +10,8 @@ The following main features are supported:
 
 h3. Project information
 
-* [Release notes](http://jonas.nitro.dk/tig/NEWS.html)
-* [Manual](http://jonas.nitro.dk/tig/manual.html)
-* [tig(1): manpage for the tig command](http://jonas.nitro.dk/tig/tig.1.html)
-* [tigrc(5): manpage for the tig configuration file](http://jonas.nitro.dk/tig/tigrc.5.html)
-* [Screenshots](http://jonas.nitro.dk/tig/screenshots/)
+* "Release notes":http://jonas.nitro.dk/tig/NEWS.html
+* "Manual":http://jonas.nitro.dk/tig/manual.html
+* "tig(1): manpage for the tig command":http://jonas.nitro.dk/tig/tig.1.html
+* "tigrc(5): manpage for the tig configuration file":http://jonas.nitro.dk/tig/tigrc.5.html
+* "Screenshots":http://jonas.nitro.dk/tig/screenshots/
