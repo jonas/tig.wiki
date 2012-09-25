@@ -5,3 +5,4 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Stage a single line*: `bind stage 1 stage-update-line`
 * *Interactive rebase*: `bind main B !git rebase -i %(commit)`
 * *Revert*: `bind main ! !git revert %(commit)`
+* *Create a new branch*: `bind branch n !@git branch %(prompt)`
