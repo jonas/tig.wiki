@@ -6,3 +6,4 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Interactive rebase*: `bind main B !git rebase -i %(commit)`
 * *Revert*: `bind main ! !git revert %(commit)`
 * *Create a new branch*: `bind branch n !@git branch %(prompt)`
+* *Add/edit notes for the current commit used during a review*: `bind generic T !git notes edit %(commit)`
