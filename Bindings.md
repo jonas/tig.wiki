@@ -8,3 +8,5 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Create a new branch*: `bind branch n !@git branch %(prompt)`
 * *Add/edit notes for the current commit used during a review*: `bind generic T !git notes edit %(commit)`
 * *less-like page scrolling*: `bind generic ^f scroll-page-down` and `bind generic ^b scroll-page-up`
+* *Add verbose flag to git-commit*: `bind generic C !git commit -v`
+* *Amend last commit*: `bind generic + !git commit --amend`
