@@ -10,3 +10,6 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *less-like page scrolling*: `bind generic ^f scroll-page-down` and `bind generic ^b scroll-page-up`
 * *Add verbose flag to git-commit*: `bind generic C !git commit -v`
 * *Amend last commit*: `bind generic + !git commit --amend`
+* *Drop the selected stash*: `bind stash D !?git stash drop %(stash)`
+* *Apply the selected stash*: `bind stash A !?git stash apply %(stash)`
+* *Stash the unstaged changes*: `bind status S !?git stash save --keep-index %(prompt)`
