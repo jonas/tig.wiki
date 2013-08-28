@@ -14,3 +14,4 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Apply the selected stash*: `bind stash A !?git stash apply %(stash)`
 * *Stash the unstaged changes*: `bind status S !?git stash save --keep-index %(prompt)`
 * *Delete a file*: `bind status D !@?rm %(file)`
+* *Tag the selected commit*: `bind main T !@git tag %(prompt) %(commit)`
