@@ -19,6 +19,7 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Open the commit on Github*: `bind generic B @sh -c "xdg-open 'https://'$(git remote -v | grep -Eo 'github.com[:/][^.]+' | head -1 | tr : /)'/commit/%(commit)'"`
 * *Patch the file under the cursor: `bind status P !git add --patch %(file)`
 * *Copy commit title to clipboard*:
+
       bind generic 9 !@sh -c "git show -s --format=%s %(commit) | xclip -selection c" # Linux
       bind generic 9 !@sh -c "git show -s --format=%s %(commit) | pbcopy" # Mac
       bind generic 9 !@sh -c "git show -s --format=%s %(commit) > /dev/clipboard" # Cygwin
