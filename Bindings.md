@@ -23,3 +23,5 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) | xclip -selection c" # Linux
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) | pbcopy" # Mac
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) > /dev/clipboard" # Cygwin
+* Open changed file in external diff (e.g Beyond Compare): `bind status <F4> !git difftool -y %(commit) %(file)`
+* Add selected file to .gitignore and open vim for additional changes: `bind status <Ctrl-r> !sh -c "echo %(file) >> .gitignore && vi .gitignore"`
