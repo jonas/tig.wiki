@@ -23,5 +23,22 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) | xclip -selection c" # Linux
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) | pbcopy" # Mac
         bind generic 9 !@sh -c "git show -s --format=%s %(commit) > /dev/clipboard" # Cygwin
-* Open changed file in external diff (e.g Beyond Compare): `bind status <F4> !git difftool -y "$(git rev-parse --show-toplevel)/%(file)`
 * Add selected file to .gitignore and open vim for additional changes: `bind status <Ctrl-r> !sh -c "echo %(file) >> .gitignore && vi .gitignore"`
+
+## Comparing commits and files in external diff tool (e.g Beyond Compare)
+
+* Compare changed file in status view: `bind status <F4> !git difftool -y "$(git rev-parse --show-toplevel)/%(file)`
+* Compare selected commit in log view (main view) with its parent: `bind main <F4> !git difftool -d %(commit)^!`
+* Compare 2 different commits in log view - Select first commit, press F5, select second commit and press hotkey again: `@git tig-compare-commits %(commit)` that requires the following alias in your .gitconfig:
+
+		tig-compare-commits = "!f() { \
+			echo Checking branch existence; \
+			if [[ $(git branch --list temp-compare-base) != \"\" ]]; then\
+				echo Branch exists, comparing with $1; \
+				git difftool -d temp-compare-base..$1; \
+				git branch --delete temp-compare-base; \
+			else \
+				echo Creating initial branch at $1; \
+				git branch temp-compare-base $1; \
+			fi;\
+		}; \
