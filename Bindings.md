@@ -27,7 +27,7 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 
 ## Comparing commits and files in external diff tool (e.g Beyond Compare)
 
-* Compare changed file in status view: `bind status <F4> !git difftool -y "$(git rev-parse --show-toplevel)/%(file)`
+* Compare changed file in status view: `bind status <F4> !sh -c "git difftool -y \"$(git rev-parse --show-toplevel)/%(file)\""`
 * Compare selected commit in log view (main view) with its parent: `bind main <F4> !git difftool -d %(commit)^!`
 * Compare 2 different commits in log view - Select first commit, press F5, select second commit and press hotkey again: `bind main <F5> @git tig-compare-commits %(commit)` that requires the following alias in your .gitconfig:
 
