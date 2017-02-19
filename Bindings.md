@@ -41,4 +41,4 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 				echo Creating initial branch at $1; \
 				git branch temp-compare-base $1; \
 			fi;\
-		}; \
+		};"
