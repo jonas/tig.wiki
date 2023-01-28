@@ -17,6 +17,7 @@ Here's a collection of custom bindings you can easily add to your [tigrc](http:/
 * *Tag the selected commit*: `bind main T !@git tag %(prompt) %(commit)`
 * *Push local changes to origin*: `bind status P !git push origin`
 * *Open the commit on Github*: `bind generic B @sh -c "xdg-open 'https://'$(git remote -v | grep -Eo 'github.com[:/][^.]+' | head -1 | tr : /)'/commit/%(commit)'"`
+* *Open the commit on any remote*: `bind generic o @sh -c "open 'https://'$(git remote -v | head -n1 | cut -f2 | sed 's|^https://||' | sed 's|^ssh://git@||' | sed 's|.git\ .*$||' | sed 's| .*$||')'/commit/%(commit)'"`
 * *Patch the file under the cursor*: `bind status P !git add --patch %(file)`
 * *Copy commit title to clipboard*:
 
